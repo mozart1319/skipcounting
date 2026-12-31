@@ -1,0 +1,1 @@
+This folder holds the WebView2 host and MSIX build script for Moza SkipCounting. The manifest identity is aligned to the reserved identity MozaCreator.MozaSkipCounting (Moza SkipCounting). Build with .github/workflows/build-msix.yml (workflow_dispatch) on a Windows runner.
